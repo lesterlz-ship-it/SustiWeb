@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/micro-datos-viaje/micro-datos-viaje.iml" filepath="$PROJECT_DIR$/micro-datos-viaje/micro-datos-viaje.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-vuelos/micro-vuelos.iml" filepath="$PROJECT_DIR$/micro-vuelos/micro-vuelos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-catalogo/micro-catalogo.iml" filepath="$PROJECT_DIR$/micro-catalogo/micro-catalogo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-orden/micro-orden.iml" filepath="$PROJECT_DIR$/micro-orden/micro-orden.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-cursos/micro-cursos.iml" filepath="$PROJECT_DIR$/micro-cursos/micro-cursos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-matricula/micro-matricula.iml" filepath="$PROJECT_DIR$/micro-matricula/micro-matricula.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-moneda/micro-moneda.iml" filepath="$PROJECT_DIR$/micro-moneda/micro-moneda.iml" />
+      <module fileurl="file://$PROJECT_DIR$/micro-tipo-cambio/micro-tipo-cambio.iml" filepath="$PROJECT_DIR$/micro-tipo-cambio/micro-tipo-cambio.iml" />
+    </modules>
+  </component>
+</project>
